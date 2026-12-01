@@ -1,4 +1,4 @@
-# BHARATINFOTECHS V4 — Neural 3D
+# BHARATINFOTECHS 
 Run `npm install --include=dev`, then `npm run dev`. Production: `npm run build` and `npm run preview`.
 Three.js WebGL neural geometry, instanced nodes, moving synapse pulses, orbital rings, scroll-linked camera and GSAP ScrollTrigger reveals. WebGL failure leaves CSS background and readable content. Reduced motion disables scroll effects and continuous animation. All V3 routes retained. Portfolio entries are concepts; contact form is a local draft, not a live submission. No production or browser testing has been completed in the generation environment.
 
